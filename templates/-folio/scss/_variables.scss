@@ -1,4 +1,6 @@
 /** Variables **********************************************/
+@use "sass:color";
+
 $base-font-family: Helvetica, Arial, sans-serif;
 $base-font-size:   16px;
 $small-font-size:  $base-font-size * 0.875;
@@ -36,8 +38,8 @@ $brown-light:   #DA7733;
 $light-gray:    #ccc !default;
 
 $grey-color:        #828282;
-$grey-color-light:  lighten($grey-color, 40%);
-$grey-color-dark:   darken($grey-color, 25%);
+$grey-color-light:  color.adjust($grey-color, $lightness: 40%);
+$grey-color-dark:   color.adjust($grey-color, $lightness: -25%);
 
 /* Set theme color *************************/
 $theme-color:   $brown-light;
